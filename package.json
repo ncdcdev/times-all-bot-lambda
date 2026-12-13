@@ -17,16 +17,16 @@
 	"author": "",
 	"license": "ISC",
 	"dependencies": {
-		"@slack/bolt": "5.1.0",
-		"valibot": "1.5.0"
+		"@slack/bolt": "5.2.0",
+		"valibot": "1.6.0"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.10",
 		"@slack/types": "3.3.1",
-		"@slack/web-api": "8.5.0",
+		"@slack/web-api": "8.7.0",
 		"@tsconfig/strictest": "2.0.9",
-		"@types/aws-lambda": "8.10.164",
-		"@types/node": "24.19.4",
+		"@types/aws-lambda": "8.10.165",
+		"@types/node": "24.19.5",
 		"esbuild": "0.28.2",
 		"typescript": "7.0.2"
 	},
@@ -38,7 +38,7 @@
 		},
 		"packageManager": {
 			"name": "pnpm",
-			"version": "12.26.0",
+			"version": "12.29.0",
 			"onFail": "download"
 		}
 	}
