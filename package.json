@@ -21,9 +21,9 @@
 		"valibot": "1.6.0"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
-		"@slack/types": "3.3.1",
-		"@slack/web-api": "8.7.0",
+		"@biomejs/biome": "2.6.11",
+		"@slack/types": "3.4.0",
+		"@slack/web-api": "8.8.0",
 		"@tsconfig/strictest": "2.0.9",
 		"@types/aws-lambda": "8.10.165",
 		"@types/node": "24.19.5",
